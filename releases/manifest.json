@@ -1,8 +1,8 @@
 {
   "freenove-32-fnk0114l": {
-    "version": "1.1.1",
+    "version": "1.1.2",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/freenove-32-fnk0114l.bin",
-    "notes": "Nueva web estilo pantalla (ON/OFF, dial circular calefaccion, boiler 40/60) + control buzzer y cada LED por separado"
+    "notes": "Preseleccion sin encender en web, info sensores media y switches LED Estado/Calentando/Fallo sincronizados en pantalla y web"
   },
   "io-pic18f2550": {
     "version": "1.1.1",
