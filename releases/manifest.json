@@ -1,8 +1,8 @@
 {
   "freenove-32-fnk0114l": {
-    "version": "1.1.2",
+    "version": "1.1.3",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/freenove-32-fnk0114l.bin",
-    "notes": "Preseleccion sin encender en web, info sensores media y switches LED Estado/Calentando/Fallo sincronizados en pantalla y web"
+    "notes": "Modo Clean-Boot OTA (200 KB RAM libre) 100% fiable para GitHub HTTPS en pantalla y placa IO"
   },
   "io-pic18f2550": {
     "version": "1.1.1",
