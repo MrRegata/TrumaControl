@@ -1,17 +1,17 @@
 {
   "freenove-32-fnk0114l": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/freenove-32-fnk0114l.bin",
-    "notes": "Soporte OTA integrado para placas esclavas PIC18F2550, ATmega328P y STM32F103"
+    "notes": "Nueva web estilo pantalla (ON/OFF, dial circular calefaccion, boiler 40/60) + control buzzer y cada LED por separado"
   },
   "io-pic18f2550": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/io_pic18f2550.trumaio",
-    "notes": "Placa IO PIC18F2550 v1.1.0 con bootloader UART OTA"
+    "notes": "Control independiente de LEDs para ahorro de consumo"
   },
   "io-atmega328p": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/io_atmega328p.trumaio",
-    "notes": "Placa IO ATmega328P v1.1.0 con bootloader UART OTA"
+    "notes": "Control independiente de los 3 LEDs (Estado/Fallo/Calor) para ahorro de consumo"
   }
 }
