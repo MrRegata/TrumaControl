@@ -1,0 +1,17 @@
+{
+  "freenove-32-fnk0114l": {
+    "version": "1.1.0",
+    "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/freenove-32-fnk0114l.bin",
+    "notes": "Soporte OTA integrado para placas esclavas PIC18F2550, ATmega328P y STM32F103"
+  },
+  "io-pic18f2550": {
+    "version": "1.1.0",
+    "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/io_pic18f2550.trumaio",
+    "notes": "Placa IO PIC18F2550 v1.1.0 con bootloader UART OTA"
+  },
+  "io-atmega328p": {
+    "version": "1.1.0",
+    "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/io_atmega328p.trumaio",
+    "notes": "Placa IO ATmega328P v1.1.0 con bootloader UART OTA"
+  }
+}
