@@ -1,8 +1,8 @@
 {
   "freenove-32-fnk0114l": {
-    "version": "1.1.4",
+    "version": "1.1.5",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/freenove-32-fnk0114l.bin",
-    "notes": "Traducciones completas 7 idiomas (incluidos LEDs), enlace privado Telegram bloqueado con clave admin y mejoras dial web"
+    "notes": "Modo bajo consumo en reposo (Wi-Fi Modem Sleep, pausa SoftAP en STA y loop eco 30 ms)"
   },
   "io-pic18f2550": {
     "version": "1.1.1",
@@ -13,5 +13,10 @@
     "version": "1.1.1",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/io_atmega328p.trumaio",
     "notes": "Control independiente de los 3 LEDs (Estado/Fallo/Calor) para ahorro de consumo"
+  },
+  "io-stm32f103": {
+    "version": "1.1.1",
+    "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/io_stm32f103.trumaio",
+    "notes": "Placa IO STM32F103C8T6 v1.1.1 con bootloader UART OTA y control independiente de LEDs"
   }
 }
