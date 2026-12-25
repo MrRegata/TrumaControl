@@ -1,8 +1,8 @@
 {
   "freenove-32-fnk0114l": {
-    "version": "1.1.13",
+    "version": "1.1.14",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/freenove-32-fnk0114l.bin",
-    "notes": "Clean-Boot OTA anti-brownout completo (15% brillo, 11 dBm TX) + verificacion OTA"
+    "notes": "Horarios web redisenados (tarjetas visuales, selector HH:MM y Boiler 60C en calefaccion) + PWM brillo 20 kHz"
   },
   "io-pic18f2550": {
     "version": "1.1.1",
