@@ -1,8 +1,8 @@
 {
   "freenove-32-fnk0114l": {
-    "version": "1.1.11",
+    "version": "1.1.12",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/freenove-32-fnk0114l.bin",
-    "notes": "Fix definitivo Clean-Boot OTA: prevencion de Brownout (rst 9) en calibracion RF Wi-Fi"
+    "notes": "Version de verificacion OTA completa desde GitHub (descarga e instalacion automatica)"
   },
   "io-pic18f2550": {
     "version": "1.1.1",
