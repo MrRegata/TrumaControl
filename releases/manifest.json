@@ -1,8 +1,8 @@
 {
   "freenove-32-fnk0114l": {
-    "version": "1.1.6",
+    "version": "1.1.7",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/freenove-32-fnk0114l.bin",
-    "notes": "Registro persistente de eventos (modos ON/OFF, fallos, enlace IO) en Ajustes de pantalla y pestana Registro + CSV en web"
+    "notes": "Clean-Boot OTA blindado (RTC + 16 KB stack + anti-cache GitHub) + Registro de eventos en pantalla/web + CSV Excel"
   },
   "io-pic18f2550": {
     "version": "1.1.1",
