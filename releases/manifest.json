@@ -1,8 +1,8 @@
 {
   "freenove-32-fnk0114l": {
-    "version": "1.1.7",
+    "version": "1.1.8",
     "url": "https://raw.githubusercontent.com/MrRegata/TrumaControl/main/releases/freenove-32-fnk0114l.bin",
-    "notes": "Clean-Boot OTA blindado (RTC + 16 KB stack + anti-cache GitHub) + Registro de eventos en pantalla/web + CSV Excel"
+    "notes": "HTTPClient oficial ESP32 3.3.12 para Clean-Boot OTA 100% estable + Registro con fecha real dd/mm/aaaa segun idioma (espera NTP)"
   },
   "io-pic18f2550": {
     "version": "1.1.1",
